@@ -55,8 +55,8 @@ nav a:hover{color:var(--a)}
 .stat .n{font-family:'Bebas Neue';font-size:3.6rem;line-height:1;color:var(--c);text-shadow:0 0 18px rgba(255,184,0,.55)}
 .stat .l{font-size:.78rem;color:var(--mut);margin-top:8px;text-transform:uppercase;letter-spacing:.12em}
 /* journey */
-.journey{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:50px;position:relative}
-.journey:before{content:"";position:absolute;top:22px;left:12%;right:12%;height:2px;background:linear-gradient(90deg,var(--line),var(--a),var(--b),var(--c))}
+.journey{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:50px;position:relative}
+.journey:before{content:"";position:absolute;top:22px;left:10%;right:10%;height:2px;background:linear-gradient(90deg,var(--line),var(--a),var(--b),var(--c))}
 .stop{text-align:center;padding:0 14px;position:relative}
 .stop .pin{width:46px;height:46px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:var(--panel);border:2px solid var(--a);font-weight:800;position:relative;z-index:1}
 .stop.next .pin{border-color:var(--c);background:var(--c);color:#000;box-shadow:0 0 0 8px rgba(255,184,0,.15),0 0 30px var(--c);animation:pulse2 2s infinite}
@@ -167,7 +167,7 @@ nav a:hover{color:var(--a)}
 .brandline span{color:var(--mut);font-weight:400}
 nav .logo{display:flex;align-items:center;gap:12px;font-family:'Segoe UI',sans-serif;font-size:1.05rem;font-weight:600;letter-spacing:0}
 .xo .card:nth-child(4n+1){border-top:3px solid #F25022}.xo .card:nth-child(4n+2){border-top:3px solid #7FBA00}.xo .card:nth-child(4n+3){border-top:3px solid #00A4EF}.xo .card:nth-child(4n+4){border-top:3px solid #FFB900}
-.journey .stop:nth-child(1) .pin{border-color:#F25022}.journey .stop:nth-child(2) .pin{border-color:#7FBA00}.journey .stop:nth-child(3) .pin{border-color:#00A4EF}
+.journey .stop:nth-child(1) .pin{border-color:#F25022}.journey .stop:nth-child(2) .pin{border-color:#7FBA00}.journey .stop:nth-child(3) .pin{border-color:#00A4EF}.journey .stop:nth-child(4) .pin{border-color:#00A4EF}
 .journey:before{background:linear-gradient(90deg,#F25022,#7FBA00,#00A4EF,#FFB900)!important}
 .ai .card:nth-child(1) .ico{color:#F25022;background:rgba(242,80,34,.1);border-color:rgba(242,80,34,.4)}.ai .card:nth-child(2) .ico{color:#7FBA00;background:rgba(127,186,0,.1);border-color:rgba(127,186,0,.4)}.ai .card:nth-child(4) .ico{color:#FFB900;background:rgba(255,185,0,.1);border-color:rgba(255,185,0,.4)}
 .btn{border-radius:4px}.btn.p{background:#0078D4;color:#fff}.btn.p:hover{background:#106EBE;box-shadow:0 12px 30px rgba(0,120,212,.45)}
@@ -272,9 +272,10 @@ footer{text-align:center;padding:30px;color:var(--mut);font-size:.8rem;border-to
     <h2>Two-time people manager, <span class="grad">ready to lead again</span></h2>
     <p class="lead">I've managed teams at Microsoft (GBB) and at Hitachi Solutions. Every role since has sharpened how I'll lead this one.</p>
     <div class="journey">
-      <div class="stop"><div class="pin">1</div><div class="tag">MICROSOFT GBB</div><h3>Global Black Belt, Field Service</h3><p>People manager; market-making wins and field training.</p></div>
-      <div class="stop"><div class="pin">2</div><div class="tag">PARTNER PRESALES</div><h3>Hitachi Solutions</h3><p>Sr. Solution Architect, Presales — managed the Manufacturing IP (D365, Azure, PowerPlat)</p></div>
-      <div class="stop"><div class="pin">3</div><div class="tag">MICROSOFT TODAY</div><h3>Principal Solution Engineer</h3><p>AI Business Solutions, Manufacturing &amp; Mobility; FY27 contact center lead.</p></div>
+      <div class="stop"><div class="pin">1</div><div class="tag">PARTNER PRESALES</div><h3>Hitachi Solutions</h3><p>Sr. Solution Architect, Presales — managed the Manufacturing IP</p></div>
+      <div class="stop"><div class="pin">2</div><div class="tag">MICROSOFT GBB</div><h3>Global Black Belt, Field Service</h3><p>People manager; market-making wins and field training.</p></div>
+      <div class="stop"><div class="pin">3</div><div class="tag">PARTNER PRESALES</div><h3>Hitachi Solutions</h3><p>Director of Presales — managed the team for manufacturing (D365, Azure, PowerPlat)</p></div>
+      <div class="stop"><div class="pin">4</div><div class="tag">MICROSOFT TODAY</div><h3>Principal Solution Engineer</h3><p>AI Business Solutions, Manufacturing &amp; Mobility; FY27 contact center lead.</p></div>
       <div class="stop next"><div class="pin"><svg class="svgi"><use href="#i-star"/></svg></div><div class="tag">NEXT</div><h3>Solution Specialist Manager</h3><p>Scale what works through a team of SEs.</p></div>
     </div>
   </div>
