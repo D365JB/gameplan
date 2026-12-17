@@ -186,7 +186,8 @@ nav .logo{display:flex;align-items:center;gap:12px;font-family:'Segoe UI',sans-s
 .sh{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;letter-spacing:.02em;font-weight:400;margin:6px 0 0}
 @media(max-width:860px){.now{grid-template-columns:1fr}}
 .wms{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.wm{font:800 .8rem/1 Inter,sans-serif;letter-spacing:.04em;color:#fff;padding:7px 10px;border-radius:4px}
-.lgw{display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:6px;padding:6px 10px;height:40px}.lgw b{color:#111;font:700 .95rem Inter,sans-serif}.lg{height:26px;max-width:130px;object-fit:contain}.lg.sq{height:26px;width:26px}.nw .logo .lgw{height:52px;padding:8px 14px}.nw .logo .lg{height:34px;max-width:170px}.nw .logo .lg.sq{width:34px}.nw .logo .lgw b{font-size:1.2rem}
+.lgw{display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:6px;padding:6px 10px;height:40px}.lgw b{color:#111;font:700 .95rem Inter,sans-serif}.clg{height:26px;max-width:130px;object-fit:contain}.clg.sq{height:26px;width:26px}.nw .logo .lgw{height:52px;padding:8px 14px}.nw .logo .clg{height:34px;max-width:170px}.nw .logo .clg.sq{width:34px}.nw .logo .lgw b{font-size:1.2rem}
+.hgrid{display:grid;grid-template-columns:1.4fr .9fr;gap:48px;align-items:center}.me{margin:0;position:relative;z-index:0}.me img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:20px;display:block;box-shadow:0 30px 80px rgba(0,0,0,.6)}.me::before{content:"";position:absolute;inset:-5px;border-radius:24px;background:linear-gradient(135deg,#F25022,#7FBA00,#00A4EF,#FFB900);z-index:-1}.me figcaption{position:absolute;left:16px;bottom:16px;display:flex;gap:10px;align-items:center;background:rgba(10,12,18,.8);backdrop-filter:blur(8px);padding:10px 14px;border-radius:10px;font-size:.85rem;color:#fff}@media(max-width:860px){.hgrid{grid-template-columns:1fr}.me{max-width:360px}}
 /* quotes */
 .quotes{margin-top:40px;position:relative;min-height:300px}
 .q{position:absolute;inset:0;opacity:0;transition:opacity .7s,transform .7s;transform:translateX(30px);pointer-events:none}
@@ -228,7 +229,7 @@ footer{text-align:center;padding:30px;color:var(--mut);font-size:.8rem;border-to
 <main>
 
 <header class="hero">
-  <div class="wrap">
+  <div class="wrap hgrid"><div>
     <div class="badge"><span class="dot"></span>Interview Loop · December 18, 2026 · Solution Specialist Manager, Business Applications</div>
     <div class="brandline"><span class="ms lg"><i></i><i></i><i></i><i></i></span><div>Microsoft<br><span>Business Applications · AI Business Solutions</span></div></div>
     <h1>JAMES<br><span class="out">BOWEN</span></h1>
@@ -239,7 +240,7 @@ footer{text-align:center;padding:30px;color:var(--mut);font-size:.8rem;border-to
       <a class="btn p" href="#playbook">See the Playbook →</a>
       <a class="btn s" href="https://www.linkedin.com/in/jamesbowen1/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
-  </div>
+  </div><figure class="me"><img src="james.jpg" alt="James Bowen"><figcaption><span class="ms"><i></i><i></i><i></i><i></i></span>Principal Solution Engineer · Microsoft</figcaption></figure></div>
   <div class="scroll-hint">SCROLL ↓</div>
 </header>
 
@@ -284,8 +285,8 @@ footer{text-align:center;padding:30px;color:var(--mut);font-size:.8rem;border-to
     <div class="kick">Impact · 2026</div>
     <h2>Winning now <span class="grad">at Microsoft</span></h2>
     <div class="now">
-      <div class="nw hero-w"><div class="logo"><span class="lgw"><img class="lg" src="https://upload.wikimedia.org/wikipedia/commons/2/26/Ecolab.svg" alt="Ecolab"></span></div><div class="big grad">$106.5M</div><div class="meta">One CRM contract · 26,000 seats</div><h4>Salesforce out, Dynamics 365 in, across every business unit</h4><div class="chips"><span class="chip">D365 Sales</span><span class="chip">Customer Service</span><span class="chip">Field Service</span><span class="chip">Copilot Studio</span><span class="chip">M365 Copilot</span></div><p class="vs">vs <s>Salesforce</s> (20+ year custom build)</p></div>
-      <div class="nw"><div class="logo"><span class="lgw"><img class="lg" src="logos/xerox.svg" alt="Xerox"></span></div><div class="big grad">$158M</div><div class="meta">5-year EA · ME3 to ME5</div><h4>Kept and scaled Dynamics 365 after the Lexmark acquisition</h4><div class="chips"><span class="chip">D365 Sales</span><span class="chip">Customer Service</span><span class="chip">M365 E5</span><span class="chip">M365 Copilot</span></div><p class="vs">vs <s>Salesforce · ServiceNow</s></p></div>
+      <div class="nw hero-w"><div class="logo"><span class="lgw"><img class="clg" src="https://upload.wikimedia.org/wikipedia/commons/2/26/Ecolab.svg" alt="Ecolab"></span></div><div class="big grad">$106.5M</div><div class="meta">One CRM contract · 26,000 seats</div><h4>Salesforce out, Dynamics 365 in, across every business unit</h4><div class="chips"><span class="chip">D365 Sales</span><span class="chip">Customer Service</span><span class="chip">Field Service</span><span class="chip">Copilot Studio</span><span class="chip">M365 Copilot</span></div><p class="vs">vs <s>Salesforce</s> (20+ year custom build)</p></div>
+      <div class="nw"><div class="logo"><span class="lgw"><img class="clg" src="logos/xerox.svg" alt="Xerox"></span></div><div class="big grad">$158M</div><div class="meta">5-year EA · ME3 to ME5</div><h4>Kept and scaled Dynamics 365 after the Lexmark acquisition</h4><div class="chips"><span class="chip">D365 Sales</span><span class="chip">Customer Service</span><span class="chip">M365 E5</span><span class="chip">M365 Copilot</span></div><p class="vs">vs <s>Salesforce · ServiceNow</s></p></div>
       <div class="nw also"><div class="hint">ALSO CLOSED IN 2026</div><ul><li><b>MHI Power + Logisnext</b><span>D365 renewal · $540K</span></li><li><b>Kennametal</b><span>Contact center · $312K</span></li><li><b>Seagate</b><span>Contact center migration · $243K</span></li><li><b>Cornerstone Building Brands</b><span>Contact center (CCaaS) · $236K</span></li><li><b>Micron</b><span>Field Service · $121K</span></li></ul><div class="more">+$1.45M across five more wins</div></div>
     </div>
     <div class="callout">Same play at Microsoft: displace Salesforce, land the platform, then expand.</div>
@@ -293,19 +294,19 @@ footer{text-align:center;padding:30px;color:var(--mut);font-size:.8rem;border-to
     <h3 class="sh">Wins built <span class="grad">across workloads</span></h3>
     <div class="deals">
       <div class="flip"><div class="flip-in">
-        <div class="face front"><div class="hint">MARKET-MAKING</div><div><div class="big grad">$25M</div><div class="meta">5-year deal · Facilities management</div><div class="wms"><span class="lgw"><img class="lg" src="logos/cbre.svg" alt="CBRE"></span></div></div></div>
+        <div class="face front"><div class="hint">MARKET-MAKING</div><div><div class="big grad">$25M</div><div class="meta">5-year deal · Facilities management</div><div class="wms"><span class="lgw"><img class="clg" src="logos/cbre.svg" alt="CBRE"></span></div></div></div>
         <div class="face back"><h4>Facilities Management</h4><div class="chips"><span class="chip">Field Service</span><span class="chip">Customer Service</span><span class="chip">F&amp;O</span><span class="chip">Azure</span></div><p class="vs">Beat <s>IFS · SAP</s></p></div>
       </div></div>
       <div class="flip"><div class="flip-in">
-        <div class="face front"><div class="hint">MARKET-MAKING</div><div><div class="big grad">$20M+</div><div class="meta">Over 4 years · Oil &amp; gas</div><div class="wms"><span class="lgw"><img class="lg" src="logos/chevron.svg" alt="Chevron"></span><span class="lgw"><img class="lg" src="logos/exxon.svg" alt="Exxon"></span><span class="lgw"><img class="lg" src="logos/conoco.svg" alt="ConocoPhillips"></span></div></div></div>
+        <div class="face front"><div class="hint">MARKET-MAKING</div><div><div class="big grad">$20M+</div><div class="meta">Over 4 years · Oil &amp; gas</div><div class="wms"><span class="lgw"><img class="clg" src="logos/chevron.svg" alt="Chevron"></span><span class="lgw"><img class="clg" src="logos/exxon.svg" alt="Exxon"></span><span class="lgw"><img class="clg" src="logos/conoco.svg" alt="ConocoPhillips"></span></div></div></div>
         <div class="face back"><h4>Oil &amp; Gas</h4><div class="chips"><span class="chip">Field Service</span><span class="chip">Customer Service</span><span class="chip">Power Platform</span><span class="chip">Azure</span></div><p style="color:var(--mut);font-size:.85rem">Integrated to SAP and Oracle</p><p class="vs">Beat <s>IFS · SAP · Oracle · Salesforce</s></p></div>
       </div></div>
       <div class="flip"><div class="flip-in">
-        <div class="face front"><div class="hint">COMPLEX INTEGRATION</div><div><div class="big grad">$9M</div><div class="meta">3-year deal · 10+ system integrations</div><div class="wms"><span class="lgw"><img class="lg" src="logos/trugreen.svg" alt="TruGreen"></span></div></div></div>
+        <div class="face front"><div class="hint">COMPLEX INTEGRATION</div><div><div class="big grad">$9M</div><div class="meta">3-year deal · 10+ system integrations</div><div class="wms"><span class="lgw"><img class="clg" src="logos/trugreen.svg" alt="TruGreen"></span></div></div></div>
         <div class="face back"><h4>Full front-office</h4><div class="chips"><span class="chip">Sales</span><span class="chip">Marketing</span><span class="chip">Field Service</span><span class="chip">Customer Service</span><span class="chip">Power Platform</span></div><p class="vs">Beat <s>Salesforce · SAP</s></p></div>
       </div></div>
       <div class="flip"><div class="flip-in">
-        <div class="face front"><div class="hint">GLOBAL IMPACT</div><div><div class="big grad">$3M</div><div class="meta">3-year deal · Spawned the WW Contoso Coffee demo</div><div class="wms"><span class="lgw" style="background:#1a1d24;border:1px solid rgba(255,255,255,.15)"><img class="lg" src="logos/canteen-full.png" alt="Canteen"></span></div></div></div>
+        <div class="face front"><div class="hint">GLOBAL IMPACT</div><div><div class="big grad">$3M</div><div class="meta">3-year deal · Spawned the WW Contoso Coffee demo</div><div class="wms"><span class="lgw" style="background:#1a1d24;border:1px solid rgba(255,255,255,.15)"><img class="clg" src="logos/canteen-full.png" alt="Canteen"></span></div></div></div>
         <div class="face back"><h4>Became a worldwide demo</h4><div class="chips"><span class="chip">Field Service</span><span class="chip">Customer Service</span><span class="chip">Power Platform</span></div><p style="color:var(--mut);font-size:.85rem">Integrated with SAP</p><p class="vs">Beat <s>SAP</s></p></div>
       </div></div>
     </div>
