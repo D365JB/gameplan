@@ -172,6 +172,19 @@ nav .logo{display:flex;align-items:center;gap:12px;font-family:'Segoe UI',sans-s
 .ai .card:nth-child(1) .ico{color:#F25022;background:rgba(242,80,34,.1);border-color:rgba(242,80,34,.4)}.ai .card:nth-child(2) .ico{color:#7FBA00;background:rgba(127,186,0,.1);border-color:rgba(127,186,0,.4)}.ai .card:nth-child(4) .ico{color:#FFB900;background:rgba(255,185,0,.1);border-color:rgba(255,185,0,.4)}
 .btn{border-radius:4px}.btn.p{background:#0078D4;color:#fff}.btn.p:hover{background:#106EBE;box-shadow:0 12px 30px rgba(0,120,212,.45)}
 .tab.on{background:#0078D4;color:#fff}
+/* winning now */
+.now{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin:40px 0 24px}
+.nw{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.nw.hero-w{border-color:#FFB900;box-shadow:0 0 40px rgba(255,185,0,.15)}
+.nw .logo{font:900 1.6rem/1 Inter,sans-serif;letter-spacing:.06em;color:#fff}
+.nw .big{font-family:'Bebas Neue',sans-serif;font-size:4rem;line-height:1}
+.nw h4{font-size:1.05rem;margin:4px 0}
+.nw .vs{margin-top:auto}
+.nw.also ul{list-style:none;padding:0;margin:8px 0;display:grid;gap:12px}
+.nw.also li b{display:block}.nw.also li span{color:var(--mut);font-size:.88rem}
+.nw .more{color:var(--a);font-weight:700;margin-top:auto}
+.sh{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;letter-spacing:.02em;font-weight:400;margin:6px 0 0}
+@media(max-width:860px){.now{grid-template-columns:1fr}}
 /* quotes */
 .quotes{margin-top:40px;position:relative;min-height:300px}
 .q{position:absolute;inset:0;opacity:0;transition:opacity .7s,transform .7s;transform:translateX(30px);pointer-events:none}
@@ -266,8 +279,16 @@ footer{text-align:center;padding:30px;color:var(--mut);font-size:.8rem;border-to
 
 <section id="wins">
   <div class="wrap reveal">
-    <div class="kick">Impact · tap or hover a card</div>
-    <h2>Wins built <span class="grad">across workloads</span></h2>
+    <div class="kick">Impact · 2026</div>
+    <h2>Winning now <span class="grad">at Microsoft</span></h2>
+    <div class="now">
+      <div class="nw hero-w"><div class="logo">ECOLAB</div><div class="big grad">$106.5M</div><div class="meta">One CRM contract · 26,000 seats</div><h4>Salesforce out, Dynamics 365 in, across every business unit</h4><div class="chips"><span class="chip">D365 Sales</span><span class="chip">Customer Service</span><span class="chip">Field Service</span><span class="chip">Copilot Studio</span><span class="chip">M365 Copilot</span></div><p class="vs">vs <s>Salesforce</s> (20+ year custom build)</p></div>
+      <div class="nw"><div class="logo">XEROX</div><div class="big grad">$158M</div><div class="meta">5-year EA · ME3 to ME5</div><h4>Kept and scaled Dynamics 365 after the Lexmark acquisition</h4><div class="chips"><span class="chip">D365 Sales</span><span class="chip">Customer Service</span><span class="chip">M365 E5</span><span class="chip">M365 Copilot</span></div><p class="vs">vs <s>Salesforce · ServiceNow</s></p></div>
+      <div class="nw also"><div class="hint">ALSO CLOSED IN 2026</div><ul><li><b>MHI Power + Logisnext</b><span>D365 renewal · $540K</span></li><li><b>Kennametal</b><span>Contact center · $312K</span></li><li><b>Seagate</b><span>Contact center migration · $243K</span></li><li><b>Cornerstone Building Brands</b><span>Contact center (CCaaS) · $236K</span></li><li><b>Micron</b><span>Field Service · $121K</span></li></ul><div class="more">+$1.45M across five more wins</div></div>
+    </div>
+    <div class="callout">Same play at Microsoft: displace Salesforce, land the platform, then expand.</div>
+    <div class="kick" style="margin-top:64px">Earlier career wins · tap or hover a card</div>
+    <h3 class="sh">Wins built <span class="grad">across workloads</span></h3>
     <div class="deals">
       <div class="flip"><div class="flip-in">
         <div class="face front"><div class="hint">MARKET-MAKING</div><div><div class="big grad">$25M</div><div class="meta">5-year deal · Facilities management</div></div></div>
