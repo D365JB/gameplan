@@ -1,6 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<style id="gate-hide">body{visibility:hidden}</style>
+<script>
+(function () {
+  var HASH = "36fad7931ef8cf0312837feba838e8721fa10adff056bb72b9050e7c1dd28528";
+  function unlock() { var s = document.getElementById("gate-hide"); if (s) s.remove(); }
+  async function sha(t) {
+    var b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t));
+    return Array.from(new Uint8Array(b)).map(function (x) { return x.toString(16).padStart(2, "0"); }).join("");
+  }
+  async function ask() {
+    while (true) {
+      var p = prompt("Password:");
+      if (p === null) { document.title = "Access denied"; return; }
+      if (await sha(p) === HASH) { sessionStorage.setItem("gate", HASH); unlock(); return; }
+      alert("Incorrect password");
+    }
+  }
+  if (sessionStorage.getItem("gate") === HASH) unlock();
+  else window.addEventListener("DOMContentLoaded", ask);
+})();
+</script>
 <meta name="robots" content="noindex,nofollow">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
